@@ -15,3 +15,5 @@ From the repository root run `scripts\compile-java.bat`, then `scripts\run-mpj.b
 - [Cross-device testing](docs/cross-device-testing.md)
 
 Run `powershell -NoProfile -ExecutionPolicy Bypass -File tests/run-all.ps1` for multicore regression tests. Run `tests/run-cross-device.ps1` with each device as described in the testing guide. Generated binaries, local third-party source and logs are intentionally excluded. Screenshots are maintained in the separate assignment report.
+
+- [Verified regression results](tests/verified-results.md)
