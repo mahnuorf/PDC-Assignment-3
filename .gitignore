@@ -1,0 +1,39 @@
+# Java compiled files
+*.class
+bin/
+target/
+
+# Eclipse workspace metadata
+.metadata/
+.recommenders/
+
+# Visual Studio generated files
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Locally imported third-party MPJ source
+native/source/
+
+# Runtime generated files
+*.log
+*.bak
+mpjdev.conf
+
+# Temporary files
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store
+~$*
